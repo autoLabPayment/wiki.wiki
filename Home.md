@@ -1,7 +1,7 @@
 ## 開発に必要なこと
 [[gitとgithubの操作方法]]
 
-[[dockerとdocker-composeの操作方法]]
+[[dockerでのnextjs構築方法]]
 
 [[yarnとnpmの操作方法]]
 
