@@ -1,4 +1,4 @@
-#yarnの概要
+# yarnの概要
 yarnはnodeのmoduleを管理するためのコマンド
 
 yarnとよく似たコマンドとしてnpmがある．yarnの方が高速
