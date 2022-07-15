@@ -1,7 +1,12 @@
 
-# [参考資料](https://zenn.dev/tkakmtst/articles/44d857610165d8)
+#構築の手順
+大体は下の参考資料通りに構築すればよい．
+ただし二箇所の修正点がある．
 
-注意事項 この資料で修正する場所
+[参考資料](https://zenn.dev/tkakmtst/articles/44d857610165d8)
+
+この資料で修正する場所
+
 docker-compose.yml
 ```
 version: '3'
