@@ -45,3 +45,8 @@ git push origin [issue番号]-[自分の名前]
 * git grep
 * git stash
 * HEADとoriginについて
+
+## GitHub Desktopの紹介
+「コマンド覚えるのめんどくせー」って人にはGUIアプリの「[Github Desktop](https://desktop.github.com/)」がオススメです
+
+diff、historyがCUIより見やすく、直感的に操作がしやすいため、基本的な操作しかしない方はこっちの方が楽だと思います
