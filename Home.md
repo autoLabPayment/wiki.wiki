@@ -17,3 +17,5 @@
 [[Recoil周りの学び]]
 
 [[React周りの学び]]
+
+[[Typescript(Javascript周りの学び)]]
