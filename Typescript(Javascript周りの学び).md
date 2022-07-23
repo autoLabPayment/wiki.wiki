@@ -1,0 +1,1 @@
+[【JavaScript】非同期処理の完了をpromiseとasync/awaitで待つ方法](https://tech.playground.style/javascript/asynchronous-processing/)
