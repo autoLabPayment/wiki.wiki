@@ -14,6 +14,8 @@
 
 [[firebaseとgoogle認証]]
 
+[[firebaseのデータ構造の決定]]
+
 [[Recoil周りの学び]]
 
 [[React周りの学び]]
